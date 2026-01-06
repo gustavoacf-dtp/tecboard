@@ -1,0 +1,65 @@
+@font-face {
+  font-family: "Unbounded";
+  src: url("../fonts/Unbounded-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../fonts/Poppins-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0e1014;
+  color: #ffffff;
+}
+
+h1 {
+  font-size: 64px;
+  font-family: "Unbounded", sans-serif;
+  text-align: center;
+}
+
+h1 span {
+  color: #9747ff;
+  font-family: Unbounded, sans-serif;
+  font-weight: bold;
+  /*font-family: serif;  
+  font-family: sans-serif;
+  font-family: monospace;*/
+}
+
+p {
+  font-family: "Poppins", sans-serif;
+  font-size: 24px;
+  text-align: center;
+}
+
+a {
+  color: #ffffff;
+  font-family: "Poppins", sans-serif;
+  font-size: 24px;
+  text-decoration: none;
+  background-color: #9747ff;
+  width: 340px;
+  height: 66px;
+  display: block;
+  text-align: center;
+  line-height: 66px;
+  border-radius: 36px;
+}
+
+/*.cor-branca {
+  color: #ffffff;
+}*/
